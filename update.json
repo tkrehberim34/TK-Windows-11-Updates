@@ -1,0 +1,16 @@
+{
+    "releases":  [
+                     {
+                         "platform":  "windows11-x64",
+                         "id":  "control",
+                         "version":  "2.0.2",
+                         "notes":  "TEST: Fan ve Soğutma sekmesi. Salt okunur sensör raporu, desteklenen üretici aracına yönlendirme; doğrudan fan hızı değiştirilmez. Test4 güvenlik ve başlangıç seçenekleri korunur.",
+                         "url":  "https://raw.githubusercontent.com/tkrehberim34/TK-Windows-11-Updates/main/control-2.0.2.zip",
+                         "sha256":  "2f8bf1f2f9c58b0de47be3fafdaac8a6319f37725471ea0d992f8c031b87d07c",
+                         "size":  31941
+                     }
+                 ],
+    "platform":  "windows11-x64",
+    "schema":  1,
+    "expiresUtc":  "2027-01-30T17:43:11.7771013Z"
+}
